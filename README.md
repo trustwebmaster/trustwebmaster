@@ -14,7 +14,7 @@
 ### 🚀 Featured work
 | Project | What it is |
 |---|---|
-| [WA-AI Assistant] | AI WhatsApp assistant with Sales, Support & Billing agents, RAG and human takeover |
+| WA-AI Assistant | AI WhatsApp assistant with Sales, Support & Billing agents, RAG and human takeover |
 | [PickUpPano](https://pickuppano.co.zw/) | Parcel delivery network: live tracking, SMS alerts, EcoCash/InnBucks payments |
 | Tyche Connect | WhatsApp loan-application bot + staff dashboard for a financial services provider |
 | Senior Mortgage Underwriting System | Multi-agent AI (LangGraph, MCP, A2A, RAG, HITL, DeepEval) |
